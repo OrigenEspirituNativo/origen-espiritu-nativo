@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORIGEN ESPÍRITU NATIVO</title>
+
+<style>
+:root{
+  --tierra:#8B5E3C;
+  --cafe:#5C3A21;
+  --beige:#F5E6D3;
+  --arena:#D6BFA7;
+}
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:var(--beige);
+  color:#2B1A12;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+header{
+  padding:15px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header img{ width:50px; }
+
+.btn{
+  background:var(--tierra);
+  color:#fff;
+  padding:12px 22px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  text-decoration:none;
+}
+
+.hero{
+  text-align:center;
+  padding:60px 0;
+}
+
+.hero h1{
+  font-size:2.5rem;
+  color:var(--cafe);
+}
+
+.hero p{
+  max-width:600px;
+  margin:auto;
+  margin-bottom:20px;
+}
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  background:#fff;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.card div{
+  padding:15px;
+}
+
+.price{
+  color:var(--tierra);
+  font-weight:bold;
+}
+
+.section{
+  padding:50px 0;
+  text-align:center;
+}
+
+.testimonial{
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+  margin-top:20px;
+}
+
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:15px 20px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <img src="logo.png">
+  <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20información%20sobre%20las%20mochilas">Comprar por WhatsApp</a>
+</header>
+
+<section class="hero">
+  <h1>Mochilas Wayuu auténticas, hechas a mano</h1>
+  <p>Cada pieza es única. Tejida por artesanas Wayuu, llevando historia, cultura y alma en cada hilo.</p>
+  <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20ver%20las%20mochilas">Ver catálogo</a>
+</section>
+
+<section class="section">
+  <h2>Nuestra colección</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581579186986-7c2c6c04c5b2">
+      <div>
+        <h3>Mochila Tradicional</h3>
+        <p>Diseño ancestral</p>
+        <span class="price">$120.000</span><br><br>
+        <a class="btn" href="https://wa.me/573000000000?text=Quiero%20esta%20mochila">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+      <div>
+        <h3>Mochila Premium</h3>
+        <p>Alta calidad</p>
+        <span class="price">$180.000</span><br><br>
+        <a class="btn" href="https://wa.me/573000000000?text=Quiero%20esta%20mochila">Comprar</a>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="section">
+  <h2>Lo que dicen nuestros clientes</h2>
+
+  <div class="testimonial">
+    "La calidad es increíble, se nota el trabajo artesanal."
+  </div>
+
+  <div class="testimonial">
+    "Compré una mochila y terminé pidiendo otra. Totalmente recomendados."
+  </div>
+</section>
+
+<section class="section">
+  <h2>Compra fácil y segura</h2>
+  <p>Escríbenos por WhatsApp y te mostramos disponibilidad, diseños y envío inmediato.</p>
+  <a class="btn" href="https://wa.me/573000000000?text=Hola%20quiero%20comprar">Hablar ahora</a>
+</section>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/573000000000?text=Hola%20quiero%20información">
+WhatsApp
+</a>
+
+</body>
+</html>
